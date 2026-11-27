@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T17:48Z",
+ "generated": "2026-11-27T10:34Z",
  "source": "career-ops scan (santifer/career-ops) + sponsorship check",
  "jobs": [
   {
@@ -29,6 +29,34 @@
    "sponsorship": "stated",
    "evidence": "…ience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and fro…",
    "jd_chars": 4284
+  },
+  {
+   "url": "https://jobs.workable.com/view/uYBXUBzLRHtBedzqgrqr9e/hybrid-senior-ios-engineer---engine-by-starling-in-london-at-starling",
+   "company": "Starling",
+   "title": "Senior iOS Engineer - Engine by Starling",
+   "location": "London, United Kingdom",
+   "posted": "2026-11-25",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “Starling Bank Limited” (name match: confirm the hiring entity)",
+   "jd_chars": 70
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8",
+   "company": "Freetrade",
+   "title": "Junior iOS Engineer",
+   "location": "London, United Kingdom",
+   "posted": "2026-11-25",
+   "salary": "40K-50K GBP",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “Freetrade Limited”",
+   "jd_chars": 6833
   },
   {
    "url": "https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2",
@@ -101,6 +129,76 @@
    "jd_chars": 3250
   },
   {
+   "url": "https://jobs.workable.com/view/6xwFRGkJL8QfwvneBtWc1t/hybrid-senior-ios-engineer-in-london-at-plum-fintech",
+   "company": "Plum",
+   "title": "Senior iOS Engineer",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-20",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “Plum Fintech”",
+   "jd_chars": 53
+  },
+  {
+   "url": "https://JPMorganChase.contacthr.com/153952987",
+   "company": "JPMorganChase",
+   "title": "Senior Lead Software Engineer - iOS Platform, JPM Personal Investing",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-19",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “JPMorgan Chase Bank, National Association” (name match: confirm the hiring entity)",
+   "jd_chars": 30
+  },
+  {
+   "url": "https://grnh.se/xvbe5e22teu",
+   "company": "Economist Group",
+   "title": "iOS Engineer",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-13",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “The Economist Newspaper Limited” (name match: confirm the hiring entity)",
+   "jd_chars": 8285
+  },
+  {
+   "url": "https://grnh.se/ex28gcr2teu",
+   "company": "Economist Group",
+   "title": "Senior iOS Engineer",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-13",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “The Economist Newspaper Limited” (name match: confirm the hiring entity)",
+   "jd_chars": 8592
+  },
+  {
+   "url": "https://grnh.se/ea9tidr2teu",
+   "company": "Economist Group",
+   "title": "Staff iOS Engineer",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-13",
+   "salary": "",
+   "countries": [
+    "United Kingdom"
+   ],
+   "sponsorship": "uk-register",
+   "evidence": "On the UK Home Office sponsor register as “The Economist Newspaper Limited” (name match: confirm the hiring entity)",
+   "jd_chars": 9135
+  },
+  {
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202448",
    "company": "Deliveroo",
    "title": "Senior Software Engineer - iOS",
@@ -141,7 +239,7 @@
    ],
    "sponsorship": "uk-register",
    "evidence": "On the UK Home Office sponsor register as “STRIPE CONSULTING LIMITED” (name match: confirm the hiring entity)",
-   "jd_chars": 3498
+   "jd_chars": 0
   },
   {
    "url": "https://www.google.com/about/careers/applications/jobs/results/119288402674623174-staff-software-engineer-mobile-ios",
@@ -323,7 +421,7 @@
    ],
    "sponsorship": "ask",
    "evidence": "",
-   "jd_chars": 279
+   "jd_chars": 157
   },
   {
    "url": "https://germantechjobs.de/jobs/Deutsche-Welle-Senior-Mobile-Developer-wmd---Berlin",
@@ -337,7 +435,7 @@
    ],
    "sponsorship": "ask",
    "evidence": "",
-   "jd_chars": 157
+   "jd_chars": 229
   },
   {
    "url": "https://germantechjobs.de/jobs/Deutsche-Welle-Mobile-Developer-wmd---Kleinmachnow",
@@ -366,6 +464,146 @@
    "sponsorship": "ask",
    "evidence": "",
    "jd_chars": 237
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/actcareers/49c3ee6e-4050-4c43-ab7c-99b74191cee1",
+   "company": "Act",
+   "title": "iOS Software Engineer",
+   "location": "Remote, Germany",
+   "posted": "2026-11-26",
+   "salary": "",
+   "countries": [
+    "Germany"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 2253
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/actcareers/a29eb8a8-1c53-4a89-bb1f-ae8c63e7895d",
+   "company": "Act",
+   "title": "iOS Software Engineer",
+   "location": "Remote, Spain",
+   "posted": "2026-11-26",
+   "salary": "",
+   "countries": [
+    "Spain"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 2253
+  },
+  {
+   "url": "https://jobs.workable.com/view/45XpRnDguuvZwH7hkHZNXg/senior-ios-engineer---swift%2Fswiftui-in-stockholm-at-inventyou-ab",
+   "company": "InventYOU",
+   "title": "Senior iOS Engineer - Swift/SwiftUI",
+   "location": "Stockholm, Sweden",
+   "posted": "2026-11-23",
+   "salary": "",
+   "countries": [
+    "Sweden"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 69
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/actcareers/848a1788-e2b5-4099-83c4-211df50e0a19",
+   "company": "Act",
+   "title": "iOS Software Engineer",
+   "location": "Zurich, Switzerland",
+   "posted": "2026-11-19",
+   "salary": "",
+   "countries": [
+    "Switzerland"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 2253
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/doit/2280113b-072b-4950-a02a-2e2d2eba890a",
+   "company": "Doit",
+   "title": "iOS Developer - AI Finance Agent",
+   "location": "Sydney, Australia",
+   "posted": "2026-11-18",
+   "salary": "",
+   "countries": [
+    "Australia"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 3476
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/Flink3/744000161066950-senior-software-engineer-ios-m-f-d-",
+   "company": "Flink",
+   "title": "Senior Software Engineer iOS (m/f/d)",
+   "location": "Berlin, Germany",
+   "posted": "2026-11-11",
+   "salary": "80000-100000 EUR",
+   "countries": [
+    "Germany"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 6694
+  },
+  {
+   "url": "https://jobdb.softgarden.de/jobdb/public/jobdb/posting/68625368/0/0/iOS+Engineer.html",
+   "company": "Porsche Digital",
+   "title": "iOS Engineer",
+   "location": "Barcelona, Spain",
+   "posted": "2026-11-09",
+   "salary": "",
+   "countries": [
+    "Spain"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 3998
+  },
+  {
+   "url": "https://careers.vanlanschotkempen.com/nl-nl/vacatures/fullstack-engineer-ios-%E2%80%94-client-and-ai-analytics",
+   "company": "Van Lanschot Kempen",
+   "title": "Fullstack Engineer iOS — Client and AI Analytics",
+   "location": "Amsterdam, Netherlands",
+   "posted": "2026-11-05",
+   "salary": "5000-6000 EUR per month",
+   "countries": [
+    "Netherlands"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 10376
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
+   "company": "Mozilla",
+   "title": "iOS Software Engineer",
+   "location": "Remote, Germany",
+   "posted": "2026-11-04",
+   "salary": "57000-76000 EUR",
+   "countries": [
+    "Germany"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 5848
+  },
+  {
+   "url": "https://JPMorganChase.contacthr.com/153919697",
+   "company": "JPMorganChase",
+   "title": "Lead Software Engineer - iOS Developer",
+   "location": "Dublin, Ireland",
+   "posted": "2026-10-14",
+   "salary": "",
+   "countries": [
+    "Ireland"
+   ],
+   "sponsorship": "ask",
+   "evidence": "",
+   "jd_chars": 30
   },
   {
    "url": "https://landing.jobs/at/inscale/ios-developer-in-lisbon-2026",
