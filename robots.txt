@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /career/
 
 Sitemap: https://desimrsam.com/sitemap.xml
